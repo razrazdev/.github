@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1360 304" width="1360" height="304" role="img" aria-labelledby="title">
+  <title id="title">razraz — two birds shaped like quotation marks</title>
+  <rect width="1360" height="304" fill="#ff5b1d"/>
+  <defs>
+    <path id="bird" fill-rule="evenodd" d="M0 89C0 40 43 0 92 0C127 0 155 18 166 50L197 54L133 87L191 103L157 118C147 176 77 236 10 210C37 202 55 187 60 167C26 161 0 130 0 89ZM130 56a16 16 0 1 1-32 0a16 16 0 1 1 32 0Z"/>
+    <g id="raz">
+      <path d="M0 0H43V23C51 4 65-3 85-2V39C57 36 45 47 45 72V124H0Z"/>
+      <path fill-rule="evenodd" d="M91 62C91 22 115-3 146-3C164-3 176 4 184 15V0H227V124H184V109C176 120 164 127 146 127C115 127 91 102 91 62ZM136 62C136 80 146 91 161 91C176 91 186 80 186 62C186 44 176 33 161 33C146 33 136 44 136 62Z"/>
+      <path d="M240 0H352V31L294 90H353V124H238V93L296 34H240Z"/>
+    </g>
+  </defs>
+  <g fill="#161413">
+    <g transform="translate(74 90)">
+      <use xlink:href="#raz"/>
+      <use xlink:href="#raz" x="364"/>
+    </g>
+    <g transform="translate(944 60) scale(.85)">
+      <use xlink:href="#bird"/>
+      <use xlink:href="#bird" x="211"/>
+    </g>
+  </g>
+</svg>
